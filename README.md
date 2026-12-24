@@ -1,5 +1,3 @@
-# data-analytics-portfolio
-Data Analytics learning journey, practical exercises, SQL queries, Python, Excel, Power BI and real-world projects.
 # Data Analytics Portfolio
 
 Welcome to my Data Analytics Portfolio!
