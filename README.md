@@ -1,43 +1,76 @@
-# Data Analytics Portfolio
+# AI | Data Analytics | Data Science Portfolio
 
-Welcome to my Data Analytics Portfolio!
+Welcome to my portfolio!
 
-I'm currently building my skills in Data Analytics, focusing on extracting insights from data, solving business problems, and developing data-driven solutions.
+I'm documenting my journey of learning and applying **Artificial Intelligence, Data Analytics, and Data Science** through practical exercises, technical implementations, and real-world projects.
+
+My goal is to develop strong analytical, programming, statistical, and AI skills while building solutions to real-world problems.
 
 **Journey Started:** 21 December 2026
 
-## Skills & Technologies
+---
 
-| Area | Tools / Technologies | Status |
+## 🎯 Career Focus
+
+- **Data Analytics:** Extracting insights, identifying trends, and supporting data-driven decisions.
+- **Data Science:** Applying statistics, programming, and machine learning to solve complex problems.
+- **Artificial Intelligence:** Exploring AI technologies, generative AI, large language models, and intelligent applications.
+
+## 🛠️ Skills & Technologies
+
+| Category | Technologies | Status |
 |---|---|---|
-| Spreadsheets | Microsoft Excel | Learning |
-| Database | SQL, PostgreSQL | Learning |
-| Programming | Python | Learning |
-| Data Analysis | NumPy, Pandas | Learning |
-| Visualization | Matplotlib, Power BI | Learning |
-| Statistics | Descriptive & Inferential Statistics | Learning |
+| Spreadsheets | Excel | Not Started |
+| Databases | SQL, PostgreSQL | Not Started |
+| Programming | Python | Not Started |
+| Data Analysis | NumPy, Pandas | Not Started |
+| Visualization | Matplotlib, Power BI, Tableau | Not Started |
+| Statistics | Descriptive & Inferential Statistics | Not Started |
+| Data Science | EDA, Feature Engineering | Not Started |
+| Machine Learning | Scikit-learn, ML Algorithms | Not Started |
+| Artificial Intelligence | Generative AI, LLMs | Not Started |
 
-## Repository Structure
+## 📚 Learning Roadmap
 
-- `01-Excel` – Excel learning notes and exercises.
-- `02-SQL` – SQL queries and database practice.
-- `03-Python` – Python fundamentals and libraries.
-- `04-Statistics` – Statistical concepts and exercises.
-- `05-Power-BI` – Power BI practice and dashboards.
-- `06-Projects` – End-to-end data analytics projects.
+| Area | Repository |
+|---|---|
+| Excel | [01-Excel](./01-Excel/) |
+| SQL | [02-SQL](./02-SQL/) |
+| Python | [03-Python](./03-Python/) |
+| Statistics & Mathematics | [04-Statistics-Mathematics](./04-Statistics-Mathematics/) |
+| Data Visualization | [05-Data-Visualization](./05-Data-Visualization/) |
+| Data Science | [06-Data-Science](./06-Data-Science/) |
+| Machine Learning | [07-Machine-Learning](./07-Machine-Learning/) |
+| Artificial Intelligence | [08-Artificial-Intelligence](./08-Artificial-Intelligence/) |
+| Projects | [09-Projects](./09-Projects/) |
 
-## Learning Approach
+## 📊 Learning Progress
 
-- Document concepts and practical exercises.
-- Practice with real-world datasets.
-- Develop analytical and problem-solving skills.
-- Build projects to demonstrate practical knowledge.
-- Continuously improve through hands-on learning.
+| Metric | Completed |
+|---|---:|
+| Topics | 0 |
+| Practical Exercises | 0 |
+| Data Analytics Projects | 0 |
+| Data Science Projects | 0 |
+| AI Projects | 0 |
 
-## Projects
+*Progress will be updated as I learn, practise, and complete projects.*
 
-Projects will be added as I progress through my learning journey.
+## 🚀 Projects
+
+Projects will be added as I develop practical skills.
+
+Each project will include its objective, tools, methodology, implementation, and key findings or results.
+
+## 📌 Learning Principles
+
+- Understand concepts before implementing them.
+- Practise with real-world datasets.
+- Write clean, understandable, and reproducible code.
+- Document the learning process and challenges.
+- Build projects that demonstrate practical problem-solving.
+- Continuously explore emerging AI and data technologies.
 
 ---
 
-*This repository documents my ongoing journey towards becoming a Data Analyst.*
+**This repository is a work in progress and represents my continuous learning journey in AI, Data Analytics, and Data Science.**
