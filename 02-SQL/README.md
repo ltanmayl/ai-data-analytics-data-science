@@ -26,7 +26,7 @@ SQL exercises and query solutions will be documented here as I progress.
 ## Tools
 
 - PostgreSQL
-- SQL
+- SQLite
 - Database management tools
 
 ## Learning Objectives
