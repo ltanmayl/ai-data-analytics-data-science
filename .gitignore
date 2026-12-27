@@ -1,1 +1,4 @@
 .vscode/
+# Large practice datasets
+02-SQL/SQL_Projects_data_Job_Analysis/csv_files/job_postings_fact.csv
+.DS_Store
