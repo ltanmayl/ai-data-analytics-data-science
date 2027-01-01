@@ -45,3 +45,21 @@ CREATE TABLE skills_job_dim
   FOREIGN KEY (skill_id)
     REFERENCES skills_dim(skill_id)
 );
+
+CREATE INDEX idx_company_id
+ON job_postings_fact(company_id);
+
+CREATE INDEX idx_skill_id
+ON skills_job_dim(skill_id);
+
+CREATE INDEX idx_job_id
+ON skills_job_dim(job_id);
+
+ALTER TABLE public.company_dim OWNER TO postgres;
+
+ALTER TABLE public.skills_dim OWNER TO postgres;
+
+ALTER TABLE public.job_postings_fact OWNER TO postgres;
+
+ALTER TABLE public.skills_job_dim OWNER TO postgres;
+
